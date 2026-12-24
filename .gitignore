@@ -1,0 +1,8 @@
+.env
+nova.db
+__pycache__/
+.venv/
+ollama_models/
+
+*.pyc
+.streamlit/secrets.toml
